@@ -25,8 +25,8 @@ namespace ExpenseTrackerV3
 
             // Create Chart manually (bypass Toolbox since it didn't cooperate)
             chartExpenses = new Chart();
-            chartExpenses.Size = new System.Drawing.Size(400, 300); // Width=400px, Height=300px
-            chartExpenses.Location = new System.Drawing.Point(10, 200); // Position inside the form (X=10, y=200)
+            chartExpenses.Size = new System.Drawing.Size(539, 453); // Width=539px, Height=453px
+            chartExpenses.Location = new System.Drawing.Point(30, 220); // Position inside the form (X=10, y=200)
             chartExpenses.ChartAreas.Add(new ChartArea("MainArea")); // Every chart needs at least one ChartArea
             this.Controls.Add(chartExpenses); // Add chart to the form's control collection
         }

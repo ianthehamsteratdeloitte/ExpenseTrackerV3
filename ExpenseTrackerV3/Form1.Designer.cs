@@ -38,7 +38,7 @@
             // 
             // textBoxAmount
             // 
-            textBoxAmount.Location = new Point(43, 30);
+            textBoxAmount.Location = new Point(74, 30);
             textBoxAmount.Name = "textBoxAmount";
             textBoxAmount.Size = new Size(150, 31);
             textBoxAmount.TabIndex = 0;
@@ -47,21 +47,21 @@
             // 
             comboBoxCategory.FormattingEnabled = true;
             comboBoxCategory.Items.AddRange(new object[] { "Food", "Rent", "Transport", "Cat" });
-            comboBoxCategory.Location = new Point(240, 30);
+            comboBoxCategory.Location = new Point(304, 30);
             comboBoxCategory.Name = "comboBoxCategory";
             comboBoxCategory.Size = new Size(182, 33);
             comboBoxCategory.TabIndex = 1;
             // 
             // dateTimePickerExpense
             // 
-            dateTimePickerExpense.Location = new Point(455, 32);
+            dateTimePickerExpense.Location = new Point(547, 32);
             dateTimePickerExpense.Name = "dateTimePickerExpense";
             dateTimePickerExpense.Size = new Size(300, 31);
             dateTimePickerExpense.TabIndex = 2;
             // 
             // buttonAdd
             // 
-            buttonAdd.Location = new Point(271, 93);
+            buttonAdd.Location = new Point(948, 32);
             buttonAdd.Name = "buttonAdd";
             buttonAdd.Size = new Size(112, 34);
             buttonAdd.TabIndex = 3;
@@ -72,17 +72,17 @@
             // dataGridViewExpenses
             // 
             dataGridViewExpenses.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewExpenses.Location = new Point(383, 180);
+            dataGridViewExpenses.Location = new Point(597, 220);
             dataGridViewExpenses.Name = "dataGridViewExpenses";
             dataGridViewExpenses.RowHeadersWidth = 62;
-            dataGridViewExpenses.Size = new Size(360, 225);
+            dataGridViewExpenses.Size = new Size(539, 453);
             dataGridViewExpenses.TabIndex = 4;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1200, 800);
             Controls.Add(dataGridViewExpenses);
             Controls.Add(buttonAdd);
             Controls.Add(dateTimePickerExpense);
