@@ -3,6 +3,7 @@ using System.Collections.Generic; // Gives us List<T>
 using System.Linq; // Lets us use LINQ (GroupBy, Sum, etc.)
 using System.Windows.Forms; // WinForms controls (Form, Button, DataGridView, etc.)
 using System.Windows.Forms.DataVisualization.Charting; // Chart control namespace
+using ExpenseTracker.Shared;
 
 namespace ExpenseTrackerV3
 {
@@ -83,10 +84,10 @@ namespace ExpenseTrackerV3
     }
 
     // A simple model class that represents an Expense entry
-    public class Expense
-    {
-        public DateTime Date { get; set; } // When the expense happened
-        public string Category { get; set; } // What type of expense (Food, Rent etc.)
-        public decimal Amount { get; set; } // How much was spent
-    }
+    //public class Expense
+    //{
+    //    public DateTime Date { get; set; } // When the expense happened
+    //    public string Category { get; set; } // What type of expense (Food, Rent etc.)
+    //    public decimal Amount { get; set; } // How much was spent
+    //}
 }
